@@ -1,0 +1,181 @@
+/* ── HERO ─────────────────────────────────────────────────────────── */
+.hero {
+  background: linear-gradient(135deg, #232f3e 0%, #37475a 50%, #131921 100%);
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: -50%; left: -50%;
+  width: 200%; height: 200%;
+  background: radial-gradient(ellipse, rgba(255, 153, 0, 0.1) 0%, transparent 60%);
+}
+
+.hero h1 { font-size: 32px; margin-bottom: 10px; }
+
+.hero p {
+  font-size: 16px;
+  color: #ccc;
+  margin-bottom: 24px;
+}
+
+.hero-btn {
+  background: #ff9900;
+  color: #111;
+  border: none;
+  padding: 12px 32px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.hero-btn:hover { background: #e68900; }
+
+/* ── DEALS BAR ────────────────────────────────────────────────────── */
+.deals-bar {
+  background: white;
+  padding: 6px 16px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 13px;
+  border-bottom: 1px solid #e7e7e7;
+  flex-wrap: wrap;
+}
+
+.deals-bar strong { color: #cc0c39; }
+
+/* ── MAIN WRAPPER ─────────────────────────────────────────────────── */
+.main {
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+/* ── SECTION TITLES ───────────────────────────────────────────────── */
+.section-title {
+  font-size: 21px;
+  font-weight: bold;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e7e7e7;
+}
+
+/* ── PROMO BANNER ─────────────────────────────────────────────────── */
+.promo-banner {
+  background: linear-gradient(135deg, #ff9900, #ffd814);
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.promo-banner h3 { font-size: 20px; font-weight: bold; }
+.promo-banner p  { font-size: 14px; }
+
+/* ── CATEGORY CARDS ───────────────────────────────────────────────── */
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.category-card {
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  cursor: pointer;
+  transition: box-shadow 0.2s, transform 0.2s;
+  text-align: center;
+}
+
+.category-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+.category-card .icon {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.category-card h3 {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* ── SEARCH RESULTS HEADER ────────────────────────────────────────── */
+.search-results-header {
+  font-size: 18px;
+  margin-bottom: 16px;
+  color: #555;
+}
+
+.search-results-header span {
+  color: #c45500;
+  font-weight: bold;
+}
+
+/* ── FOOTER ───────────────────────────────────────────────────────── */
+footer {
+  background: #232f3e;
+  color: white;
+  margin-top: 40px;
+}
+
+.footer-top {
+  background: #37475a;
+  text-align: center;
+  padding: 12px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.footer-top:hover { background: #434e5e; }
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 24px;
+  padding: 32px 40px;
+}
+
+.footer-col h4 {
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.footer-col ul { list-style: none; }
+
+.footer-col ul li {
+  font-size: 13px;
+  color: #aaa;
+  padding: 3px 0;
+  cursor: pointer;
+}
+
+.footer-col ul li:hover {
+  color: white;
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  background: #131921;
+  text-align: center;
+  padding: 16px;
+  font-size: 12px;
+  color: #aaa;
+}

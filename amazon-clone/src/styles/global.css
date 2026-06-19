@@ -1,0 +1,142 @@
+/* ── RESET & BASE ─────────────────────────────────────────────────── */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f3f3;
+  color: #0f1111;
+}
+
+/* ── UTILITY ──────────────────────────────────────────────────────── */
+.stars {
+  color: #ff9900;
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.reviews {
+  color: #007185;
+  font-size: 12px;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.price-main {
+  font-size: 20px;
+  font-weight: bold;
+  color: #0f1111;
+}
+
+.price-main sup {
+  font-size: 12px;
+  vertical-align: super;
+}
+
+.price-old {
+  font-size: 13px;
+  color: #565959;
+  text-decoration: line-through;
+}
+
+.price-off {
+  font-size: 13px;
+  color: #cc0c39;
+  font-weight: bold;
+}
+
+.delivery {
+  font-size: 12px;
+  color: #007600;
+  margin-bottom: 10px;
+}
+
+.product-badge {
+  display: inline-block;
+  background: #cc0c39;
+  color: white;
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 3px;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+.product-badge.prime {
+  background: #00a8e1;
+}
+
+/* ── RATING BAR ───────────────────────────────────────────────────── */
+.rating-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  margin-bottom: 3px;
+}
+
+.rating-bar-bg {
+  flex: 1;
+  height: 12px;
+  background: #e7e7e7;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.rating-bar-fill {
+  height: 12px;
+  background: #ff9900;
+  border-radius: 3px;
+}
+
+/* ── TOAST ────────────────────────────────────────────────────────── */
+.toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #232f3e;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  z-index: 400;
+  animation: toastIn 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+@keyframes toastIn {
+  from { opacity: 0; transform: translateX(-50%) translateY(20px); }
+  to   { opacity: 1; transform: translateX(-50%) translateY(0); }
+}
+
+/* ── SCROLL TO TOP ────────────────────────────────────────────────── */
+.scroll-top {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background: #232f3e;
+  color: white;
+  border: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+  z-index: 50;
+  transition: background 0.2s, transform 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.scroll-top:hover {
+  background: #37475a;
+  transform: translateY(-2px);
+}
